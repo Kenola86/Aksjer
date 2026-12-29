@@ -14,3 +14,5 @@ NYTT: Legg til nye selskaper med Oslo Bors-symbol (uten .OL), navn, antall og ut
 KALENDER: Nye selskaper legges automatisk i kalenderen for de manedene du velger. For eksisterende selskaper trykk Velg maneder i tabellen og skriv manedsnumre 1-12. Alle endringer lagres lokalt.
 
 NYTT: Kursutvikling i kroner og prosent for dag, uke, maned og kalenderar. Beregnet fra historiske sluttkurser fra Yahoo, med dagens beholdning. Ikke totalavkastning med utbytte og handler.
+
+EIERE: Velg Kenneth eller Marielle for hver rad. Eksisterende rader starter som Ufordelt. Samme ticker kan legges inn for begge med egne antall. Maanedsdiagrammet viser stablede soeyler og sum per person.
