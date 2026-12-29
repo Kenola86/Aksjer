@@ -1,0 +1,14 @@
+AKSJEOVERSIKT 2027 - YAHOO FINANCE
+
+1. Opprett en gratis Netlify-konto.
+2. Legg hele denne mappen i et GitHub-repositorium og importer repositoriet som nytt Netlify-nettsted.
+3. Netlify finner netlify.toml og publiserer index.html og serverfunksjonen.
+4. Aksjekurser hentes automatisk ved åpning og hvert 15. minutt.
+
+Merk: Dra-og-slipp av bare index.html gir IKKE serverfunksjonen. Bruk Git-integrasjon eller Netlify CLI for deploy av funksjoner.
+Yahoo Finance er uoffisielt, og kan blokkere datainnhenting. Ingen kurser blir funnet på eller erstattet med simulerte tall.
+Utbytteanslagene for 2027 er basert på 2026 og oppdateres manuelt.
+
+NYTT: Legg til nye selskaper med Oslo Bors-symbol (uten .OL), navn, antall og utbytteanslag. Fjern selskaper eller endre beholdningen i tabellen. Endringer lagres lokalt i nettleseren. Kursinnhenting gjelder ogsa nye symboler. Kalenderen er forelopig kun for de syv opprinnelige selskapene.
+
+KALENDER: Nye selskaper legges automatisk i kalenderen for de manedene du velger. For eksisterende selskaper trykk Velg maneder i tabellen og skriv manedsnumre 1-12. Alle endringer lagres lokalt.
