@@ -12,3 +12,5 @@ Utbytteanslagene for 2027 er basert på 2026 og oppdateres manuelt.
 NYTT: Legg til nye selskaper med Oslo Bors-symbol (uten .OL), navn, antall og utbytteanslag. Fjern selskaper eller endre beholdningen i tabellen. Endringer lagres lokalt i nettleseren. Kursinnhenting gjelder ogsa nye symboler. Kalenderen er forelopig kun for de syv opprinnelige selskapene.
 
 KALENDER: Nye selskaper legges automatisk i kalenderen for de manedene du velger. For eksisterende selskaper trykk Velg maneder i tabellen og skriv manedsnumre 1-12. Alle endringer lagres lokalt.
+
+NYTT: Kursutvikling i kroner og prosent for dag, uke, maned og kalenderar. Beregnet fra historiske sluttkurser fra Yahoo, med dagens beholdning. Ikke totalavkastning med utbytte og handler.
